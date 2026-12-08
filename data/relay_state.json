@@ -1,5 +1,5 @@
 {
- "famem_last": 3993,
+ "famem_last": 3994,
  "vunesp_proj": {
   "FSJO2601": {
    "t": "Processo Seletivo - Residência Médica | Hospital e Maternidade Santa Joana S/A - Fac Santa Joana",
@@ -124,6 +124,10 @@
   "PMRC2601": {
    "t": "Concurso Público - Educação | Prefeitura Municipal de Rio Claro",
    "prof": 2
+  },
+  "CMIH2601": {
+   "t": "Concurso Público 1/2026 | Câmara da Estância Balneária de Itanhaém",
+   "prof": 0
   }
  }
 }
