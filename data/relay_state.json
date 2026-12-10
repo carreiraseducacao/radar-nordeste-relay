@@ -1,5 +1,5 @@
 {
- "famem_last": 3995,
+ "famem_last": 3996,
  "vunesp_proj": {
   "FSJO2601": {
    "t": "Processo Seletivo - Residência Médica | Hospital e Maternidade Santa Joana S/A - Fac Santa Joana",
@@ -127,6 +127,18 @@
   },
   "CMIH2601": {
    "t": "Concurso Público 1/2026 | Câmara da Estância Balneária de Itanhaém",
+   "prof": 0
+  },
+  "UNBA2602": {
+   "t": "Concurso Público - Assistente Administrativo II | UNESP Bauru - Faculdade de Ciências",
+   "prof": 0
+  },
+  "UEDR2601": {
+   "t": "Concurso Público - Assistente Administrativo II | Unesp Dracena - Faculdade de Ciências Agrárias e Tecnológica",
+   "prof": 0
+  },
+  "USJC2602": {
+   "t": "Concurso Público - Técnico em Radiologia | UNESP São José dos Campos - Inst. de Ciência e Tecnologia",
    "prof": 0
   }
  }
